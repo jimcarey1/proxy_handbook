@@ -1,0 +1,6 @@
+{
+  "name": "Proxy Documentation Guide",
+  "description": "An interactive, comprehensive guide and simulator for HTTP proxies, forward/reverse proxies, load balancing, security protocols, Golang examples, and AWS EC2 provisioning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
